@@ -12,9 +12,9 @@
     "totalPostosCadastrados": 187,
     "totalCidades": 22,
     "precosMedios": {
-      "gasolina": 7.39,
-      "etanol": 5.05,
-      "diesel": 8.18
+      "gasolina": 7.37,
+      "etanol": 5.04,
+      "diesel": 8.21
     }
   },
   {
@@ -30,7 +30,7 @@
     "totalPostosCadastrados": 544,
     "totalCidades": 98,
     "precosMedios": {
-      "gasolina": 6.64,
+      "gasolina": 6.63,
       "etanol": 4.94,
       "diesel": 7.49
     }
@@ -48,9 +48,9 @@
     "totalPostosCadastrados": 139,
     "totalCidades": 16,
     "precosMedios": {
-      "gasolina": 6.39,
-      "etanol": 5.63,
-      "diesel": 7.34
+      "gasolina": 6.38,
+      "etanol": 5.67,
+      "diesel": 7.35
     }
   },
   {
@@ -84,9 +84,9 @@
     "totalPostosCadastrados": 3497,
     "totalCidades": 416,
     "precosMedios": {
-      "gasolina": 6.68,
-      "etanol": 4.62,
-      "diesel": 7.55
+      "gasolina": 6.65,
+      "etanol": 4.63,
+      "diesel": 7.43
     }
   },
   {
@@ -102,9 +102,9 @@
     "totalPostosCadastrados": 1973,
     "totalCidades": 183,
     "precosMedios": {
-      "gasolina": 6.83,
-      "etanol": 5.13,
-      "diesel": 7.41
+      "gasolina": 6.79,
+      "etanol": 5.12,
+      "diesel": 7.38
     }
   },
   {
@@ -120,9 +120,9 @@
     "totalPostosCadastrados": 369,
     "totalCidades": 1,
     "precosMedios": {
-      "gasolina": 6.5,
-      "etanol": 4.44,
-      "diesel": 7.31
+      "gasolina": 6.42,
+      "etanol": 4.39,
+      "diesel": 7.27
     }
   },
   {
@@ -138,9 +138,9 @@
     "totalPostosCadastrados": 767,
     "totalCidades": 78,
     "precosMedios": {
-      "gasolina": 6.49,
-      "etanol": 4.92,
-      "diesel": 6.91
+      "gasolina": 6.51,
+      "etanol": 4.95,
+      "diesel": 6.92
     }
   },
   {
@@ -156,9 +156,9 @@
     "totalPostosCadastrados": 1919,
     "totalCidades": 244,
     "precosMedios": {
-      "gasolina": 6.51,
-      "etanol": 4.31,
-      "diesel": 7.07
+      "gasolina": 6.46,
+      "etanol": 4.3,
+      "diesel": 6.98
     }
   },
   {
@@ -174,9 +174,9 @@
     "totalPostosCadastrados": 1704,
     "totalCidades": 216,
     "precosMedios": {
-      "gasolina": 6.47,
-      "etanol": 5.09,
-      "diesel": 7.39
+      "gasolina": 6.44,
+      "etanol": 5.08,
+      "diesel": 7.31
     }
   },
   {
@@ -192,9 +192,9 @@
     "totalPostosCadastrados": 1115,
     "totalCidades": 142,
     "precosMedios": {
-      "gasolina": 6.74,
-      "etanol": 4.15,
-      "diesel": 7.46
+      "gasolina": 6.72,
+      "etanol": 4.16,
+      "diesel": 7.37
     }
   },
   {
@@ -211,8 +211,8 @@
     "totalCidades": 79,
     "precosMedios": {
       "gasolina": 6.54,
-      "etanol": 4.17,
-      "diesel": 7.45
+      "etanol": 4.19,
+      "diesel": 7.44
     }
   },
   {
@@ -229,8 +229,8 @@
     "totalCidades": 836,
     "precosMedios": {
       "gasolina": 6.34,
-      "etanol": 4.37,
-      "diesel": 7.1
+      "etanol": 4.39,
+      "diesel": 7.07
     }
   },
   {
@@ -246,9 +246,9 @@
     "totalPostosCadastrados": 2813,
     "totalCidades": 396,
     "precosMedios": {
-      "gasolina": 6.53,
-      "etanol": 4.37,
-      "diesel": 7.36
+      "gasolina": 6.56,
+      "etanol": 4.42,
+      "diesel": 7.34
     }
   },
   {
@@ -264,9 +264,9 @@
     "totalPostosCadastrados": 842,
     "totalCidades": 217,
     "precosMedios": {
-      "gasolina": 6.28,
-      "etanol": 4.59,
-      "diesel": 7.26
+      "gasolina": 6.27,
+      "etanol": 4.58,
+      "diesel": 7.23
     }
   },
   {
@@ -282,9 +282,9 @@
     "totalPostosCadastrados": 1633,
     "totalCidades": 142,
     "precosMedios": {
-      "gasolina": 6.65,
-      "etanol": 4.82,
-      "diesel": 7.48
+      "gasolina": 6.62,
+      "etanol": 4.81,
+      "diesel": 7.45
     }
   },
   {
@@ -300,9 +300,9 @@
     "totalPostosCadastrados": 1542,
     "totalCidades": 182,
     "precosMedios": {
-      "gasolina": 6.66,
-      "etanol": 4.76,
-      "diesel": 7.04
+      "gasolina": 6.62,
+      "etanol": 4.74,
+      "diesel": 6.96
     }
   },
   {
@@ -318,9 +318,9 @@
     "totalPostosCadastrados": 1193,
     "totalCidades": 220,
     "precosMedios": {
-      "gasolina": 6.47,
-      "etanol": 4.8,
-      "diesel": 7.62
+      "gasolina": 6.42,
+      "etanol": 4.77,
+      "diesel": 7.58
     }
   },
   {
@@ -336,9 +336,9 @@
     "totalPostosCadastrados": 730,
     "totalCidades": 160,
     "precosMedios": {
-      "gasolina": 6.36,
-      "etanol": 4.94,
-      "diesel": 7.37
+      "gasolina": 6.27,
+      "etanol": 4.89,
+      "diesel": 7.33
     }
   },
   {
@@ -354,9 +354,9 @@
     "totalPostosCadastrados": 3051,
     "totalCidades": 493,
     "precosMedios": {
-      "gasolina": 6.22,
-      "etanol": 4.83,
-      "diesel": 7.13
+      "gasolina": 6.25,
+      "etanol": 4.86,
+      "diesel": 7.11
     }
   },
   {
@@ -373,7 +373,7 @@
     "totalCidades": 92,
     "precosMedios": {
       "gasolina": 6.65,
-      "etanol": 4.94,
+      "etanol": 4.97,
       "diesel": 7.19
     }
   },
@@ -410,7 +410,7 @@
     "precosMedios": {
       "gasolina": 7.57,
       "etanol": 5.38,
-      "diesel": 7.62
+      "diesel": 7.61
     }
   },
   {
@@ -426,9 +426,9 @@
     "totalPostosCadastrados": 2037,
     "totalCidades": 294,
     "precosMedios": {
-      "gasolina": 6.32,
-      "etanol": 4.66,
-      "diesel": 7.21
+      "gasolina": 6.34,
+      "etanol": 4.69,
+      "diesel": 7.2
     }
   },
   {
@@ -444,9 +444,9 @@
     "totalPostosCadastrados": 318,
     "totalCidades": 67,
     "precosMedios": {
-      "gasolina": 6.86,
-      "etanol": 5.13,
-      "diesel": 7.1
+      "gasolina": 6.84,
+      "etanol": 5.12,
+      "diesel": 7.01
     }
   },
   {
@@ -463,8 +463,8 @@
     "totalCidades": 641,
     "precosMedios": {
       "gasolina": 6.39,
-      "etanol": 4.16,
-      "diesel": 7.29
+      "etanol": 4.2,
+      "diesel": 7.26
     }
   },
   {
@@ -480,9 +480,9 @@
     "totalPostosCadastrados": 391,
     "totalCidades": 120,
     "precosMedios": {
-      "gasolina": 6.84,
+      "gasolina": 6.82,
       "etanol": 4.96,
-      "diesel": 7.35
+      "diesel": 7.3
     }
   }
 ]
